@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kancharla Foundation - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; padding: 0;
+            background: #f4f4f4;
+            color: #222;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 30px 0;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .project {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+        }
+        footer {
+            background: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+        @media (max-width: 700px) {
+            .projects {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kancharla Foundation</h1>
+        <p>Empowering Communities, Enabling Change</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="container">
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                Kancharla Foundation is a non-profit organization dedicated to uplifting underprivileged communities through education, healthcare, and sustainable development initiatives. Our mission is to create lasting positive impact and empower individuals to build a better future.
+            </p>
+        </section>
+        <section id="projects">
+            <h2>Our Projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Education for All</h3>
+                    <p>Providing scholarships, school supplies, and digital learning resources to children in rural areas.</p>
+                </div>
+                <div class="project">
+                    <h3>Health Camps</h3>
+                    <p>Organizing free medical camps and awareness programs to improve community health and hygiene.</p>
+                </div>
+                <div class="project">
+                    <h3>Women Empowerment</h3>
+                    <p>Conducting skill development workshops and supporting women entrepreneurs.</p>
+                </div>
+                <div class="project">
+                    <h3>Green Initiatives</h3>
+                    <p>Promoting tree plantation drives and environmental awareness campaigns.</p>
+                </div>
+            </div>
+        </section>
+        <section id="team">
+            <h2>Our Team</h2>
+            <p>
+                Our dedicated team comprises passionate volunteers, educators, healthcare professionals, and social workers committed to making a difference.
+            </p>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>
+                Email: <a href="mailto:info@kancharlafoundation.org">info@kancharlafoundation.org</a><br>
+                Phone: +91-12345-67890<br>
+                Address: 123, Main Road, Hyderabad, India
+            </p>
+        </section>
+    </div>
+    <footer>
+        &copy; 2024 Kancharla Foundation. All rights reserved.
+    </footer>
+</body>
+</html>
